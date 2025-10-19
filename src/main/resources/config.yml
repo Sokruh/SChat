@@ -1,0 +1,12 @@
+chat:
+  # %player% - player name
+  # %message% - message
+  # PAPI Placeholders are supported.
+  format: "%player%: %message%"
+  allow-colors: true
+  color-symbol: "&"
+  color-permission: "sChat.color"
+
+messages:
+  reloaded: "&aSChat configuration reloaded."
+  no-permission: "&cYou don't have permission to do that."
