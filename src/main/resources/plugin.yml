@@ -1,0 +1,8 @@
+name: SChat
+version: '1.0-SNAPSHOT'
+main: dev.sogur.sChat.SChat
+api-version: '1.21'
+prefix: SlidingHolograms
+authors: [ Sogur ]
+description: A customizable chat format plugin using VaultAPI.
+website: https://kontula.net
